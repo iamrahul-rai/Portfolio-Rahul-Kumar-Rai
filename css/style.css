@@ -172,34 +172,3 @@
   .tl-date { text-align: left; padding-top: 0; }
   .about-text { font-size: 18px; }
 }
-
-.skills-container {
-        display: flex;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 10px;
-    }
-
-    .skill {
-        display: inline-flex;
-        align-items: center;
-        gap: 7px;
-        padding: 9px 14px;
-        background: #354d69;
-        color: #dce6f2;
-        border-radius: 30px;
-        font-size: 13px;
-        font-weight: 500;
-        white-space: nowrap;
-    }
-
-    .skill svg {
-        width: 15px;
-        height: 15px;
-        stroke: #cbd8e8;
-        fill: none;
-        stroke-width: 1.8;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-        flex-shrink: 0;
-    }
